@@ -15,7 +15,6 @@ I'm a Computer Science undergraduate focused on building practical AI-powered ap
 
 ### Generative AI & Intelligent Applications
 - **[AI-Powered Contract Intelligence](https://github.com/PShreesh7/AI-Powered-Contract-Intelligence-Risk-Scoring-NLP)** — NLP-based contract analysis, clause extraction and risk scoring.
-- **[Intelligent LangChain Agent](https://github.com/PShreesh7)** — Experiments with LLM-powered agents and API integrations. *(See repositories for the current project source.)*
 - **[Skill Arena](https://github.com/PShreesh7/skill-arena)** — Gamified coding and learning platform.
 
 ### Computer Vision & Machine Learning
