@@ -71,8 +71,8 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=PShreesh7&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=26D6B5&text_color=C9D1D9&icon_color=9B75FF" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PShreesh7&layout=compact&hide_border=true&bg_color=0D1117&title_color=26D6B5&text_color=C9D1D9" alt="Most used languages" />
+  <img height="170" src="./profile/stats.svg" alt="GitHub statistics" />
+  <img height="170" src="./profile/top-langs.svg" alt="Most used languages" />
 </p>
 
 <p align="center">
