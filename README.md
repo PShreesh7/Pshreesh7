@@ -25,7 +25,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=PShreesh7&label=PROFILE%20VIEWS&color=26d6b5&style=for-the-badge" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/PShreesh7?label=FOLLOWERS&style=for-the-badge&color=7b61ff" alt="GitHub followers" />
-  <img src="https://img.shields.io/github/stars/PShreesh7?affiliations=OWNER%2CCOLLABORATOR&label=TOTAL%20STARS&style=for-the-badge&color=26d6b5" alt="GitHub stars" />
+  <img src="https://img.shields.io/badge/FOCUS-GENAI%20%26%20PROMPT%20ENGINEERING-26d6b5?style=for-the-badge" alt="GenAI and prompt engineering focus" />
 </p>
 
 ## 🚀 Featured Projects
