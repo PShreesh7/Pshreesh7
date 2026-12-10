@@ -1,72 +1,73 @@
-# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/> Hi, I'm Shreesh 
-  
-  <img src="https://github.com/PShreesh7/image-hosting/blob/main/ChatGPT%20Image%20May%2011%2C%202025%2C%2009_20_00%20PM.png" alt="Shreesh Banner" style="width:100%; border-radius: 10px;" />
+# 👋 Hi, I'm Shreesh Pandey
 
-<!-- Snake Game Repo View -->
+### GenAI & Prompt Engineering | Python | AI/ML
 
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
+I'm a Computer Science undergraduate focused on building practical AI-powered applications and intelligent systems. I enjoy experimenting with LLMs, prompt design, automation and computer vision.
 
-   
-🚀 I'm a developer who turns tea👁️ into code.  
-🔭 Exploring the world, one project at a time.
- - I'm a Computer Science student passionate about software development, Machine Learning, data analysis, and exploring various technologies. 
-
-
-🌍 Exploring the world through tech  
-💻 AI/ML Developer | 🚀 Full Stack Enthusiast | 🧠 Curious Learner | 💬 Ask me about training models
+- 🤖 Exploring Generative AI, LLMs, prompt engineering and AI agents.
+- 🧩 Building projects with Python, LangChain, APIs and machine learning.
+- 🔎 Interested in RAG, AI evaluation, automation and computer vision.
+- 🚀 Open to GenAI / AI engineering internships and full-time opportunities.
 
 ---
 
-### 🛠 Tech Stack & Tools  
+## 🚀 Featured Projects
+
+### Generative AI & Intelligent Applications
+- **[AI-Powered Contract Intelligence](https://github.com/PShreesh7/AI-Powered-Contract-Intelligence-Risk-Scoring-NLP)** — NLP-based contract analysis, clause extraction and risk scoring.
+- **[Intelligent LangChain Agent](https://github.com/PShreesh7)** — Experiments with LLM-powered agents and API integrations. *(See repositories for the current project source.)*
+- **[Skill Arena](https://github.com/PShreesh7/skill-arena)** — Gamified coding and learning platform.
+
+### Computer Vision & Machine Learning
+- **[Jagriti AI](https://github.com/PShreesh7/JagritiAi)** — Driver-safety monitoring using computer vision and facial landmarks.
+- **[Virtual Calculator](https://github.com/PShreesh7/Virtual-Calculator)** — Gesture-based calculator using computer vision.
+- **[Battery Twin](https://github.com/PShreesh7/Battery_Twin)** — Physics-informed neural network approach to battery digital-twin modelling.
+
+➡️ [Explore all my repositories](https://github.com/PShreesh7?tab=repositories)
+
+---
+
+## 🛠️ Technologies & Tools
+
+**Languages:** Python · Java · SQL
+
+**Generative AI:** Prompt Engineering · LLMs · LangChain · RAG · AI Agents · LLM APIs
+
+**AI / ML:** TensorFlow · PyTorch · scikit-learn · OpenCV · NumPy
+
+**Backend & Data:** FastAPI · MySQL · Supabase
+
+**Tools:** Git · GitHub · VS Code · Google AI Studio
+
+---
+
+## 📊 GitHub Activity
+
 <p align="center">
-  <a href="https://skillicons.dev">
-     <img src="https://skillicons.dev/icons?i=tensorflow,opencv,mysql,python,pytorch,react,nodejs,js,java,html,css,git,github,aws,linux" />
-  </a>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PShreesh7&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PShreesh7&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=PShreesh7&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
 ---
 
-### 📈 GitHub Stats
+## 🧊 3D Contribution Calendar
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=PShreesh7&show_icons=true&theme=tokyonight" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com?user=PShreesh7&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=PShreesh7&theme=react-dark" />
+  <img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D GitHub contribution calendar" width="100%" />
 </p>
 
 ---
 
-### 🔥 Fun Developer Badges
+## 🌐 Connect
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=PShreesh7&label=Visitors&color=brightgreen" alt="visitors"/>
-  <img src="https://img.shields.io/badge/Focus-Creating%20Awesome%20Stuff-blueviolet?style=flat-square"/>
+<p align="left">
+  <a href="https://www.linkedin.com/in/shreesh-pandey-556109249/">LinkedIn</a> ·
+  <a href="https://shreeshhhdev.vercel.app/">Portfolio</a> ·
+  <a href="https://github.com/PShreesh7">GitHub</a>
 </p>
 
----
-
-### 🧠 My Learning
-
-- Front-end: React, HTML, CSS, JavaScript  
-- Back-end: Node.js, Express.js  
-- Database: MongoDB, MySQL  
-- Version Control: Git, GitHub
-- Other Languages: Python,Java,C,Kotlin
-- Model Training: TensorFlow,openCV,scikit-Learn
-- Data Analysis: pandas, NumPy, Matplotlib, Jupyter
-
----
-
-### 📫 Let’s Connect!
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/shreesh-pandey-556109249/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-green?style=flat&logo=firefox)](http://shreeshhdev.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/Instagram-Connect-pink?style=flat&logo=Instagram)](https://www.instagram.com/whois5hreeshh/profilecard/?igsh=MWJ6aTBiamNoOHV4bQ==)
-
-## 👁️ Visitors
-![visitors](https://visitor-badge.laobi.icu/badge?page_id=your-username.PShreesh7)
+<p align="center"><i>Building, learning and experimenting with AI — one project at a time.</i></p>
