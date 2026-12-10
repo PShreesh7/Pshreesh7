@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">Shreesh Pandey — Developer Collector Card</title><desc id="desc">Holographic collector card for Shreesh Pandey, GenAI and prompt engineering developer.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080912"/><stop offset=".52" stop-color="#111326"/><stop offset="1" stop-color="#101b25"/></linearGradient>
+ <linearGradient id="foil" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7b55ff"/><stop offset=".28" stop-color="#27d6bd"/><stop offset=".58" stop-color="#397dff"/><stop offset=".82" stop-color="#e16ec7"/><stop offset="1" stop-color="#29d6ad"/></linearGradient>
+ <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".11"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1200" height="520" rx="30" fill="url(#bg)"/>
+<rect x="9" y="9" width="1182" height="502" rx="26" fill="none" stroke="url(#foil)" stroke-width="7"/>
+<rect x="24" y="24" width="1152" height="472" rx="20" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+<path d="M30 430 L510 24 L800 24 L320 496 Z" fill="url(#shine)"/>
+<g font-family="Arial,sans-serif">
+ <text x="58" y="72" fill="#8fe9dc" font-size="17" font-weight="700" letter-spacing="5">COLLECTOR'S EDITION • 2026</text>
+ <text x="58" y="142" fill="#f7f7ff" font-size="56" font-weight="700">Shreesh Pandey</text>
+ <text x="60" y="184" fill="#aeb8ce" font-size="24">@PShreesh7  •  GenAI / Prompt Engineering</text>
+ <circle cx="1015" cy="117" r="66" fill="#111e30" stroke="url(#foil)" stroke-width="5"/>
+ <text x="1015" y="137" fill="#ffffff" font-size="52" font-weight="700" text-anchor="middle">SP</text>
+ <text x="58" y="246" fill="#71e5d1" font-size="16" font-weight="700" letter-spacing="3">SPECIALTIES</text>
+ <g font-size="18" font-weight="700">
+  <rect x="58" y="267" width="170" height="42" rx="12" fill="#142a35" stroke="#28cdb3"/><text x="143" y="294" fill="#c5fff2" text-anchor="middle">Prompt Design</text>
+  <rect x="242" y="267" width="130" height="42" rx="12" fill="#142a35" stroke="#28cdb3"/><text x="307" y="294" fill="#c5fff2" text-anchor="middle">LLM Apps</text>
+  <rect x="386" y="267" width="126" height="42" rx="12" fill="#20203c" stroke="#9272f4"/><text x="449" y="294" fill="#e0d8ff" text-anchor="middle">AI Agents</text>
+  <rect x="526" y="267" width="94" height="42" rx="12" fill="#20203c" stroke="#9272f4"/><text x="573" y="294" fill="#e0d8ff" text-anchor="middle">RAG</text>
+  <rect x="634" y="267" width="196" height="42" rx="12" fill="#20203c" stroke="#9272f4"/><text x="732" y="294" fill="#e0d8ff" text-anchor="middle">Computer Vision</text>
+ </g>
+ <path d="M58 346 H1142" stroke="#ffffff" stroke-opacity=".16"/>
+ <text x="58" y="389" fill="#8192aa" font-size="15" font-weight="700" letter-spacing="3">BUILDER PROFILE</text>
+ <text x="58" y="430" fill="#e9edf8" font-size="22">Python  •  LangChain  •  FastAPI  •  PyTorch  •  OpenCV  •  SQL</text>
+ <text x="58" y="474" fill="#7ee7d1" font-size="16">Building, learning and experimenting with AI.</text>
+ <text x="1140" y="474" fill="#7d89a0" font-size="14" text-anchor="end">github.com/PShreesh7</text>
+</g>
+</svg>
